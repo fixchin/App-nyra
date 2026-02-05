@@ -1,0 +1,4 @@
+# App-nyra
+Aplicativo de vendas de roupas fitness
+<h1>NYRA</h1>
+<p>Fiz o site pensando em mulheres fortes, que querem se sentir empoderadas todos os dias. Usei a onça como símbolo de coragem, liberdade e poder, para mostrar que cada mulher pode ser única, destemida e cheia de presença. Aqui, você encontra inspiração, histórias e dicas para se reconhecer forte e confiante, conectando-se com a sua própria essência.Fiz o site pensando em mulheres fortes, que querem se sentir empoderadas todos os dias. Usei a onça como símbolo de coragem, liberdade e poder, para mostrar que cada mulher pode ser única, destemida e cheia de presença. Aqui, você encontra inspiração, histórias e dicas para se reconhecer forte e confiante, conectando-se com a sua própria essência. Link- https://marvelapp.com/prototype/358gj986/screen/98442665</p>
